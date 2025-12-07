@@ -2,7 +2,7 @@
 
 This chapter will guide you through the process of installing and configuring Gazebo for use with ROS 2.
 
-![Placeholder for Gazebo Installation Diagram](img/gazebo_installation.png)
+![Placeholder for Gazebo Installation Diagram](/img/gazebo_installation.svg)
 
 ## Installation
 

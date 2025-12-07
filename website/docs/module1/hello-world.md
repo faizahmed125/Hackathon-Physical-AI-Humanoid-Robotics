@@ -2,7 +2,7 @@
 
 This chapter will walk you through creating a simple "hello world" publisher and subscriber in ROS 2 using Python.
 
-![Placeholder for Publisher/Subscriber Diagram](img/pub_sub_diagram.png)
+![Placeholder for Publisher/Subscriber Diagram](/img/pub_sub_diagram.svg)
 
 ```python
 # This is a placeholder for the "hello world" publisher code.

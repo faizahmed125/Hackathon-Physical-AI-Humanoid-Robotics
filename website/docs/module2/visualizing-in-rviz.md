@@ -2,7 +2,7 @@
 
 This chapter will explain how to use RViz to visualize the robot model from the Gazebo simulation.
 
-![Placeholder for RViz Diagram](img/rviz_diagram.png)
+![Placeholder for RViz Diagram](/img/rviz_diagram.svg)
 
 ## Launching RViz
 

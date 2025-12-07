@@ -2,7 +2,7 @@
 
 This chapter will cover the basics of creating a URDF robot model for use in Gazebo.
 
-![Placeholder for URDF Diagram](img/urdf_diagram.png)
+![Placeholder for URDF Diagram](/img/urdf_diagram.svg)
 
 ## URDF Basics
 

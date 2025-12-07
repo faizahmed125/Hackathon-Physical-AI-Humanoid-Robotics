@@ -2,7 +2,7 @@
 
 This chapter will introduce the concept of digital twins and the importance of simulation in robotics.
 
-![Placeholder for Digital Twin Diagram](img/digital_twin.png)
+![Placeholder for Digital Twin Diagram](/img/digital_twin.svg)
 
 ## Why Simulation?
 

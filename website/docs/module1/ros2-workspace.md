@@ -2,7 +2,7 @@
 
 This chapter will guide you through the process of creating a ROS 2 workspace to organize your ROS 2 packages.
 
-![Placeholder for ROS 2 Workspace Diagram](img/ros2_workspace.png)
+![Placeholder for ROS 2 Workspace Diagram](/img/ros2_workspace.svg)
 
 ## Practice Tasks
 

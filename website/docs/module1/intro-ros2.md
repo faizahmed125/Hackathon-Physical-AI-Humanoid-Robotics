@@ -2,7 +2,7 @@
 
 This chapter will introduce the fundamental concepts of ROS 2.
 
-![Placeholder for ROS 2 Architecture Diagram](img/ros2_architecture.png)
+![Placeholder for ROS 2 Architecture Diagram](/img/ros2_architecture.svg)
 
 ## Practice Tasks
 
