@@ -23,7 +23,8 @@
 - [ ] T001 Initialize Docusaurus project (e.g., `npx create-docusaurus@latest my-website classic --typescript`)
 - [ ] T002 Configure Docusaurus `docusaurus.config.js` for sidebar navigation and basic theme.
 - [ ] T003 Create base directory structure: `docs/`, `src/`, `static/` as per plan.md project structure.
-- [ ] T004 Configure Docusaurus for GitHub Pages deployment in `docusaurus.config.js`.
+- [ ] T004 [P] Create example code directories in `src/`: `ros2_examples/`, `gazebo_unity_examples/`, `isaac_examples/`, `vla_examples/`, `capstone_examples/`.
+- [ ] T005 Configure Docusaurus for GitHub Pages deployment in `docusaurus.config.js`.
 
 ---
 
@@ -31,12 +32,12 @@
 
 **Purpose**: Research and key decisions that MUST be complete before content creation
 
-- [ ] T005 [P] Research recommended ROS 2 distro (Humble vs Iron) and update `specs/001-physical-ai-robotics-book/research.md`.
-- [ ] T006 [P] Research Isaac Sim deployment options (on-prem vs. cloud) and update `specs/001-physical-ai-robotics-book/research.md`.
-- [ ] T007 [P] Research minimum and ideal hardware configurations and update `specs/001-physical-ai-robotics-book/research.md`.
-- [ ] T008 Consolidate research findings and make final decisions for ROS 2 distro, Isaac Sim workflows, and hardware configurations.
-- [ ] T009 Document decisions in `specs/001-physical-ai-robotics-book/plan.md` or as separate ADRs.
-- [ ] T010 [P] Define detailed Docusaurus structure, sidebar layout, and folder naming conventions for `docs/`.
+- [ ] T006 [P] Research recommended ROS 2 distro (Humble vs Iron) and update `specs/001-physical-ai-robotics-book/research.md`.
+- [ ] T007 [P] Research Isaac Sim deployment options (on-prem vs. cloud) and update `specs/001-physical-ai-robotics-book/research.md`.
+- [ ] T008 [P] Research minimum and ideal hardware configurations and update `specs/001-physical-ai-robotics-book/research.md`.
+- [ ] T009 Consolidate research findings and make final decisions for ROS 2 distro, Isaac Sim workflows, and hardware configurations.
+- [ ] T010 Document decisions in `specs/001-physical-ai-robotics-book/plan.md` or as separate ADRs.
+- [ ] T011 [P] Define detailed Docusaurus structure, sidebar layout, and folder naming conventions for `docs/`.
 
 **Checkpoint**: Foundation ready - content creation can now begin in parallel
 
@@ -50,14 +51,14 @@
 
 ### Implementation for User Story 1
 
-- [ ] T011 [US1] Create `docs/module1/` directory.
-- [ ] T012 [US1] Create `docs/module1/intro-ros2.md` chapter (Learning objectives, key concepts of ROS 2).
-- [ ] T013 [US1] Create `docs/module1/ros2-env-setup.md` chapter (Step-by-step guide for Ubuntu 22.04 + ROS 2 installation).
-- [ ] T014 [US1] Create `docs/module1/ros2-workspace.md` chapter (Step-by-step guide for creating ROS 2 workspace).
-- [ ] T015 [US1] Create `docs/module1/hello-world.md` chapter (Code examples for ROS 2 Python publisher/subscriber).
-- [ ] T016 [US1] [P] Develop and test ROS 2 Python "hello world" code example in `src/ros2_examples/`.
-- [ ] T017 [US1] Validate code examples in `src/ros2_examples/` on Ubuntu 22.04 with chosen ROS 2 distro.
-- [ ] T018 [US1] Add diagrams (placeholder images) and practice tasks to Module 1 chapters.
+- [ ] T012 [US1] Create `docs/module1/` directory.
+- [ ] T013 [US1] Create `docs/module1/intro-ros2.md` chapter (Learning objectives, key concepts of ROS 2).
+- [ ] T014 [US1] Create `docs/module1/ros2-env-setup.md` chapter (Step-by-step guide for Ubuntu 22.04 + ROS 2 installation).
+- [ ] T015 [US1] Create `docs/module1/ros2-workspace.md` chapter (Step-by-step guide for creating ROS 2 workspace).
+- [ ] T016 [US1] Create `docs/module1/hello-world.md` chapter (Code examples for ROS 2 Python publisher/subscriber).
+- [ ] T017 [US1] [P] Develop and test ROS 2 Python "hello world" code example in `src/ros2_examples/`.
+- [ ] T018 [US1] Validate code examples in `src/ros2_examples/` on Ubuntu 22.04 with chosen ROS 2 distro.
+- [ ] T019 [US1] Add diagrams (placeholder images) and practice tasks to Module 1 chapters.
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -71,13 +72,13 @@
 
 ### Implementation for User Story 2
 
-- [ ] T019 [US2] Create `docs/module2/` directory.
-- [ ] T020 [US2] Create initial chapters for Module 2 (e.g., `docs/module2/intro-sim.md`, `docs/module2/gazebo-setup.md`, `docs/module2/robot-model.md`).
-- [ ] T021 [US2] Add step-by-step guides and code examples for Gazebo/Unity setup and basic robot simulation.
-- [ ] T022 [US2] Add instructions for visualizing robot in RViz.
-- [ ] T023 [US2] [P] Develop and test Gazebo/Unity simulation code examples in `src/gazebo_unity_examples/`.
-- [ ] T024 [US2] Validate code examples in `src/gazebo_unity_examples/` on Ubuntu 22.04 with Gazebo/Unity.
-- [ ] T025 [US2] Add diagrams (placeholder images) and practice tasks to Module 2 chapters.
+- [ ] T020 [US2] Create `docs/module2/` directory.
+- [ ] T021 [US2] Create initial chapters for Module 2 (e.g., `docs/module2/intro-sim.md`, `docs/module2/gazebo-setup.md`, `docs/module2/robot-model.md`).
+- [ ] T022 [US2] Add step-by-step guides and code examples for Gazebo/Unity setup and basic robot simulation.
+- [ ] T023 [US2] Add instructions for visualizing robot in RViz.
+- [ ] T024 [US2] [P] Develop and test Gazebo/Unity simulation code examples in `src/gazebo_unity_examples/`.
+- [ ] T025 [US2] Validate code examples in `src/gazebo_unity_examples/` on Ubuntu 22.04 with Gazebo/Unity.
+- [ ] T026 [US2] Add diagrams (placeholder images) and practice tasks to Module 2 chapters.
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -91,12 +92,12 @@
 
 ### Implementation for User Story 3
 
-- [ ] T026 [US3] Create `docs/module3/` directory.
-- [ ] T027 [US3] Create initial chapters for Module 3 (e.g., `docs/module3/intro-isaac.md`, `docs/module3/slam-nav.md`).
-- [ ] T028 [US3] Add step-by-step guides and code examples for NVIDIA Isaac Sim setup, SLAM, and navigation.
-- [ ] T029 [US3] [P] Develop and test NVIDIA Isaac Sim code examples for SLAM and navigation in `src/isaac_examples/`.
-- [ ] T030 [US3] Validate code examples in `src/isaac_examples/` on Ubuntu 22.04 with NVIDIA Isaac Sim.
-- [ ] T031 [US3] Add diagrams (placeholder images) and practice tasks to Module 3 chapters.
+- [ ] T027 [US3] Create `docs/module3/` directory.
+- [ ] T028 [US3] Create initial chapters for Module 3 (e.g., `docs/module3/intro-isaac.md`, `docs/module3/slam-nav.md`).
+- [ ] T029 [US3] Add step-by-step guides and code examples for NVIDIA Isaac Sim setup, SLAM, and navigation.
+- [ ] T030 [US3] [P] Develop and test NVIDIA Isaac Sim code examples for SLAM and navigation in `src/isaac_examples/`.
+- [ ] T031 [US3] Validate code examples in `src/isaac_examples/` on Ubuntu 22.04 with NVIDIA Isaac Sim.
+- [ ] T032 [US3] Add diagrams (placeholder images) and practice tasks to Module 3 chapters.
 
 **Checkpoint**: All user stories should now be independently functional
 
@@ -110,12 +111,12 @@
 
 ### Implementation for User Story 4
 
-- [ ] T032 [US4] Create `docs/module4/` directory.
-- [ ] T033 [US4] Create initial chapters for Module 4 (e.g., `docs/module4/intro-vla.md`, `docs/module4/whisper-llm.md`, `docs/module4/robot-action.md`).
-- [ ] T034 [US4] Add step-by-step guides and code examples for VLA pipeline integration (Whisper, LLM, ROS 2 control).
-- [ ] T035 [US4] [P] Develop and test VLA pipeline code examples in `src/vla_examples/`.
-- [ ] T036 [US4] Validate code examples in `src/vla_examples/` on Ubuntu 22.04 with VLA pipeline.
-- [ ] T037 [US4] Add diagrams (placeholder images) and practice tasks to Module 4 chapters.
+- [ ] T033 [US4] Create `docs/module4/` directory.
+- [ ] T034 [US4] Create initial chapters for Module 4 (e.g., `docs/module4/intro-vla.md`, `docs/module4/whisper-llm.md`, `docs/module4/robot-action.md`).
+- [ ] T035 [US4] Add step-by-step guides and code examples for VLA pipeline integration (Whisper, LLM, ROS 2 control).
+- [ ] T036 [US4] [P] Develop and test VLA pipeline code examples in `src/vla_examples/`.
+- [ ] T037 [US4] Validate code examples in `src/vla_examples/` on Ubuntu 22.04 with VLA pipeline.
+- [ ] T038 [US4] Add diagrams (placeholder images) and practice tasks to Module 4 chapters.
 
 **Checkpoint**: All user stories should now be independently functional
 
@@ -127,10 +128,10 @@
 
 ### Implementation for Capstone Project
 
-- [ ] T038 Create `docs/capstone/` directory.
-- [ ] T039 Create chapters for Capstone Project, guiding the student through integrating all modules.
-- [ ] T040 Develop and test the integrated capstone project code in `src/capstone_examples/`.
-- [ ] T041 Validate the capstone project produces a working simulation pipeline: Whisper → LLM Planner → ROS 2 → Navigation → Perception → Manipulation.
+- [ ] T039 Create `docs/capstone/` directory.
+- [ ] T040 Create chapters for Capstone Project, guiding the student through integrating all modules.
+- [ ] T041 Develop and test the integrated capstone project code in `src/capstone_examples/`.
+- [ ] T042 Validate the capstone project produces a working simulation pipeline: Whisper → LLM Planner → ROS 2 → Navigation → Perception → Manipulation.
 
 ---
 
@@ -138,15 +139,15 @@
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T042 Create `docs/appendices/` directory.
-- [ ] T043 Create `docs/appendices/hardware.md` chapter (Hardware requirements and recommendations).
-- [ ] T044 Create `docs/appendices/troubleshooting.md` chapter.
-- [ ] T045 Create `docs/appendices/glossary.md` chapter.
-- [ ] T046 Proofread all book content for clarity, consistency, and technical accuracy.
-- [ ] T047 Ensure APA citation style is applied consistently throughout the book.
-- [ ] T048 Verify Flesch-Kincaid grade level (10-12) of the entire book.
-- [ ] T049 Deploy Docusaurus site to GitHub Pages (`npm run deploy`).
-- [ ] T050 Conduct a final review of the entire book against the project's success criteria.
+- [ ] T043 Create `docs/appendices/` directory.
+- [ ] T044 Create `docs/appendices/hardware.md` chapter (Hardware requirements and recommendations).
+- [ ] T045 Create `docs/appendices/troubleshooting.md` chapter.
+- [ ] T046 Create `docs/appendices/glossary.md` chapter.
+- [ ] T047 Proofread all book content for clarity, consistency, and technical accuracy.
+- [ ] T048 Ensure APA citation style is applied consistently throughout the book.
+- [ ] T049 Verify Flesch-Kincaid grade level (10-12) of the entire book.
+- [ ] T050 Deploy Docusaurus site to GitHub Pages (`npm run deploy`).
+- [ ] T051 Conduct a final review of the entire book against the project's success criteria.
 
 ---
 

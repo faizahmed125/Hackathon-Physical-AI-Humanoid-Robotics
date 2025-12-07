@@ -111,7 +111,7 @@ package.json               # Node.js dependencies for Docusaurus
 - **Isaac Sim workflows**: On-prem vs. cloud implications for students.
 - **Hardware configurations**: Detailed minimum and ideal setups.
 - **Citation Style**: APA (as per user input).
-- **Glossary**: Decision on whether to include one based on previous clarification.
+- **Glossary**: A comprehensive glossary of technical terms will be included in the appendices.
 
 ## Testing Strategy
 

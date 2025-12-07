@@ -85,7 +85,7 @@ A student can give a voice command to the robot, which is then interpreted by an
 - **FR-002**: Each module MUST contain 4-6 chapters.
 - **FR-003**: Each chapter MUST include learning objectives, key concepts, step-by-step guides, code examples, diagrams, and practice tasks.
 - **FR-004**: The book MUST be written in Markdown and be compatible with Docusaurus.
-- **FR-005**: All code examples MUST be written in Python using `rclpy` and be runnable in a specified Linux environment.
+- **FR-005**: All code examples MUST be written in Python using `rclpy` and be runnable in Ubuntu 22.04 LTS.
 - **FR-006**: The capstone project MUST demonstrate a complete voice-to-action pipeline.
 - **FR-007**: The system MUST use ROS 2 for the robotic nervous system.
 - **FR-008**: The system MUST use Gazebo or Unity for the digital twin.
@@ -94,12 +94,24 @@ A student can give a voice command to the robot, which is then interpreted by an
 
 ### Key Entities *(include if feature involves data)*
 
-- **Book**: The top-level entity, containing modules and chapters.
-- **Module**: A collection of chapters focused on a specific topic (e.g., ROS 2, Digital Twin).
-- **Chapter**: A single document containing educational content.
-- **Robot**: The humanoid robot, which has a physical (or simulated) presence and is controlled by the software.
-- **Environment**: The simulated world in which the robot operates.
-- **AI Model**: A machine learning model (e.g., for SLAM, navigation, or language understanding).
+- **Book**: The top-level entity representing the entire technical guide.
+  - Attributes: `title`, `author`, `version`, `modules`, `chapters`, `target_audience`, `language`, `publication_date`.
+  - Relationships: Contains Modules and Chapters.
+- **Module**: A major section of the book, grouping related chapters.
+  - Attributes: `title`, `learning_outcomes`, `chapters`, `duration` (estimated learning time).
+  - Relationships: Belongs to a Book, Contains Chapters.
+- **Chapter**: A single unit of learning content within a module.
+  - Attributes: `title`, `learning_objectives`, `key_concepts`, `step_by_step_guides`, `code_examples`, `diagrams`, `practice_tasks`, `summary`, `references`.
+  - Relationships: Belongs to a Module.
+- **Robot**: The humanoid robot, representing the physical (or simulated) entity being controlled.
+  - Attributes: `type`, `control_interface` (e.g., ROS 2), `sensors`, `actuators`.
+  - Relationships: Interacts with Environment, controlled by AI Model.
+- **Environment**: The simulated world or real-world setting where the robot operates.
+  - Attributes: `simulation_platform` (e.g., Gazebo, Isaac Sim), `obstacles`, `objects_of_interest`.
+  - Relationships: Hosts Robot.
+- **AI Model**: A machine learning model used for perception, navigation, or language understanding.
+  - Attributes: `type` (e.g., SLAM, LLM), `framework` (e.g., PyTorch), `input_data`, `output_data`.
+  - Relationships: Controls Robot, processes Environment data.
 
 ## Success Criteria *(mandatory)*
 
