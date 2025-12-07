@@ -107,9 +107,9 @@ package.json               # Node.js dependencies for Docusaurus
 ## Decisions Needing Documentation
 
 - **Docusaurus structure**: Sidebar layout, folder naming conventions within `docs/`.
-- **Target ROS 2 distro**: Justification for chosen distro (Humble vs Iron).
-- **Isaac Sim workflows**: On-prem vs. cloud implications for students.
-- **Hardware configurations**: Detailed minimum and ideal setups.
+- **Target ROS 2 distro**: ROS 2 Humble Hawksbill (LTS)
+- **Isaac Sim workflows**: Cloud Deployment (Primary Recommendation)
+- **Hardware configurations**: See `research.md` for detailed minimum and recommended specs.
 - **Citation Style**: APA (as per user input).
 - **Glossary**: A comprehensive glossary of technical terms will be included in the appendices.
 

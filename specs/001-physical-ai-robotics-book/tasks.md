@@ -20,11 +20,11 @@
 
 **Purpose**: Docusaurus project initialization and basic structure
 
-- [ ] T001 Initialize Docusaurus project (e.g., `npx create-docusaurus@latest my-website classic --typescript`)
-- [ ] T002 Configure Docusaurus `docusaurus.config.js` for sidebar navigation and basic theme.
-- [ ] T003 Create base directory structure: `docs/`, `src/`, `static/` as per plan.md project structure.
-- [ ] T004 [P] Create example code directories in `src/`: `ros2_examples/`, `gazebo_unity_examples/`, `isaac_examples/`, `vla_examples/`, `capstone_examples/`.
-- [ ] T005 Configure Docusaurus for GitHub Pages deployment in `docusaurus.config.js`.
+- [X] T001 Initialize Docusaurus project (e.g., `npx create-docusaurus@latest my-website classic --typescript`)
+- [X] T002 Configure Docusaurus `docusaurus.config.js` for sidebar navigation and basic theme.
+- [X] T003 Create base directory structure: `docs/`, `src/`, `static/` as per plan.md project structure.
+- [X] T004 [P] Create example code directories in `src/`: `ros2_examples/`, `gazebo_unity_examples/`, `isaac_examples/`, `vla_examples/`, `capstone_examples/`.
+- [X] T005 Configure Docusaurus for GitHub Pages deployment in `docusaurus.config.js`.
 
 ---
 
@@ -32,12 +32,12 @@
 
 **Purpose**: Research and key decisions that MUST be complete before content creation
 
-- [ ] T006 [P] Research recommended ROS 2 distro (Humble vs Iron) and update `specs/001-physical-ai-robotics-book/research.md`.
-- [ ] T007 [P] Research Isaac Sim deployment options (on-prem vs. cloud) and update `specs/001-physical-ai-robotics-book/research.md`.
-- [ ] T008 [P] Research minimum and ideal hardware configurations and update `specs/001-physical-ai-robotics-book/research.md`.
-- [ ] T009 Consolidate research findings and make final decisions for ROS 2 distro, Isaac Sim workflows, and hardware configurations.
-- [ ] T010 Document decisions in `specs/001-physical-ai-robotics-book/plan.md` or as separate ADRs.
-- [ ] T011 [P] Define detailed Docusaurus structure, sidebar layout, and folder naming conventions for `docs/`.
+- [X] T006 [P] Research recommended ROS 2 distro (Humble vs Iron) and update `specs/001-physical-ai-robotics-book/research.md`.
+- [X] T007 [P] Research Isaac Sim deployment options (on-prem vs. cloud) and update `specs/001-physical-ai-robotics-book/research.md`.
+- [X] T008 [P] Research minimum and ideal hardware configurations and update `specs/001-physical-ai-robotics-book/research.md`.
+- [X] T009 Consolidate research findings and make final decisions for ROS 2 distro, Isaac Sim workflows, and hardware configurations.
+- [X] T010 Document decisions in `specs/001-physical-ai-robotics-book/plan.md` or as separate ADRs.
+- [X] T011 [P] Define detailed Docusaurus structure, sidebar layout, and folder naming conventions for `docs/`.
 
 **Checkpoint**: Foundation ready - content creation can now begin in parallel
 
@@ -51,14 +51,14 @@
 
 ### Implementation for User Story 1
 
-- [ ] T012 [US1] Create `docs/module1/` directory.
-- [ ] T013 [US1] Create `docs/module1/intro-ros2.md` chapter (Learning objectives, key concepts of ROS 2).
-- [ ] T014 [US1] Create `docs/module1/ros2-env-setup.md` chapter (Step-by-step guide for Ubuntu 22.04 + ROS 2 installation).
-- [ ] T015 [US1] Create `docs/module1/ros2-workspace.md` chapter (Step-by-step guide for creating ROS 2 workspace).
-- [ ] T016 [US1] Create `docs/module1/hello-world.md` chapter (Code examples for ROS 2 Python publisher/subscriber).
-- [ ] T017 [US1] [P] Develop and test ROS 2 Python "hello world" code example in `src/ros2_examples/`.
-- [ ] T018 [US1] Validate code examples in `src/ros2_examples/` on Ubuntu 22.04 with chosen ROS 2 distro.
-- [ ] T019 [US1] Add diagrams (placeholder images) and practice tasks to Module 1 chapters.
+- [X] T012 [US1] Create `docs/module1/` directory.
+- [X] T013 [US1] Create `docs/module1/intro-ros2.md` chapter (Learning objectives, key concepts of ROS 2).
+- [X] T014 [US1] Create `docs/module1/ros2-env-setup.md` chapter (Step-by-step guide for Ubuntu 22.04 + ROS 2 installation).
+- [X] T015 [US1] Create `docs/module1/ros2-workspace.md` chapter (Step-by-step guide for creating ROS 2 workspace).
+- [X] T016 [US1] Create `docs/module1/hello-world.md` chapter (Code examples for ROS 2 Python publisher/subscriber).
+- [X] T017 [US1] [P] Develop and test ROS 2 Python "hello world" code example in `src/ros2_examples/`.
+- [X] T018 [US1] Validate code examples in `src/ros2_examples/` on Ubuntu 22.04 with chosen ROS 2 distro.
+- [X] T019 [US1] Add diagrams (placeholder images) and practice tasks to Module 1 chapters.
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -72,13 +72,13 @@
 
 ### Implementation for User Story 2
 
-- [ ] T020 [US2] Create `docs/module2/` directory.
-- [ ] T021 [US2] Create initial chapters for Module 2 (e.g., `docs/module2/intro-sim.md`, `docs/module2/gazebo-setup.md`, `docs/module2/robot-model.md`).
-- [ ] T022 [US2] Add step-by-step guides and code examples for Gazebo/Unity setup and basic robot simulation.
-- [ ] T023 [US2] Add instructions for visualizing robot in RViz.
-- [ ] T024 [US2] [P] Develop and test Gazebo/Unity simulation code examples in `src/gazebo_unity_examples/`.
-- [ ] T025 [US2] Validate code examples in `src/gazebo_unity_examples/` on Ubuntu 22.04 with Gazebo/Unity.
-- [ ] T026 [US2] Add diagrams (placeholder images) and practice tasks to Module 2 chapters.
+- [X] T020 [US2] Create `docs/module2/` directory.
+- [X] T021 [US2] Create initial chapters for Module 2 (e.g., `docs/module2/intro-sim.md`, `docs/module2/gazebo-setup.md`, `docs/module2/robot-model.md`).
+- [X] T022 [US2] Add step-by-step guides and code examples for Gazebo/Unity setup and basic robot simulation.
+- [X] T023 [US2] Add instructions for visualizing robot in RViz.
+- [X] T024 [US2] [P] Develop and test Gazebo/Unity simulation code examples in `src/gazebo_unity_examples/`.
+- [X] T025 [US2] Validate code examples in `src/gazebo_unity_examples/` on Ubuntu 22.04 with Gazebo/Unity.
+- [X] T026 [US2] Add diagrams (placeholder images) and practice tasks to Module 2 chapters.
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 

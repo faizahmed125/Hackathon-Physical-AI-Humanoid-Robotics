@@ -6,8 +6,7 @@ param(
     [string]$ShortName,
     [int]$Number = 0,
     [switch]$Help,
-    [Parameter(ValueFromRemainingArguments = $true)]
-    [string[]]$FeatureDescription
+    [string]$FeatureDescriptionFile
 )
 $ErrorActionPreference = 'Stop'
 
@@ -27,13 +26,20 @@ if ($Help) {
     exit 0
 }
 
-# Check if feature description provided
-if (-not $FeatureDescription -or $FeatureDescription.Count -eq 0) {
-    Write-Error "Usage: ./create-new-feature.ps1 [-Json] [-ShortName <name>] <feature description>"
+if (-not [string]::IsNullOrEmpty($FeatureDescriptionFile)) {
+    if (Test-Path $FeatureDescriptionFile) {
+        $featureDesc = Get-Content $FeatureDescriptionFile -Raw
+Write-Host "Feature Description: $featureDesc"
+    }
+    else {
+        Write-Error "Feature description file not found: $FeatureDescriptionFile"
+        exit 1
+    }
+}
+else {
+    Write-Error "Usage: ./create-new-feature.ps1 [-Json] [-ShortName <name>] -FeatureDescriptionFile <file>"
     exit 1
 }
-
-$featureDesc = ($FeatureDescription -join ' ').Trim()
 
 # Resolve repository root. Prefer git information when available, but fall back
 # to searching for repository markers so the workflow still functions in repositories that
@@ -292,4 +298,3 @@ if ($Json) {
     Write-Output "HAS_GIT: $hasGit"
     Write-Output "SPECIFY_FEATURE environment variable set to: $branchName"
 }
-
